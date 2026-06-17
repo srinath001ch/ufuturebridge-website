@@ -1,0 +1,253 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="hero">
+
+```
+<div class="container text-center">
+
+    <h1 class="hero-title">
+        UFutureBridge Global Education
+    </h1>
+
+    <p class="hero-tagline">
+        Building Bridges To Your Future
+    </p>
+
+    <p class="hero-subtitle">
+        Study Abroad • Student Visa • Tourist Visa • Visiting Visa
+    </p>
+
+    <a href="#lead-form" class="btn btn-gold">
+        Get Free Counseling
+    </a>
+
+</div>
+```
+
+</section>
+
+<section class="stats-section">
+
+```
+<div class="container">
+
+    <div class="row text-center">
+
+        <div class="col-md-3">
+            <div class="stat-card">
+                <h2>500+</h2>
+                <p>Students Guided</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="stat-card">
+                <h2>8</h2>
+                <p>Countries</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="stat-card">
+                <h2>95%</h2>
+                <p>Visa Success</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="stat-card">
+                <h2>24/7</h2>
+                <p>Support</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+<section class="destination-section">
+
+```
+<div class="container">
+
+    <h2 class="section-title">
+        Study Destinations
+    </h2>
+
+    <div class="row">
+
+        <div class="col-md-3 mb-4">
+            <div class="country-card">
+                <h3>🇬🇧 UK</h3>
+                <p>Top Ranked Universities</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="country-card">
+                <h3>🇺🇸 USA</h3>
+                <p>World Class Education</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="country-card">
+                <h3>🇨🇦 Canada</h3>
+                <p>Affordable Education</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="country-card">
+                <h3>🇦🇺 Australia</h3>
+                <p>Excellent Career Growth</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="country-card">
+                <h3>🇩🇪 Germany</h3>
+                <p>Low Tuition Fees</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="country-card">
+                <h3>🇮🇪 Ireland</h3>
+                <p>Growing Tech Hub</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="country-card">
+                <h3>🇮🇹 Italy</h3>
+                <p>Quality European Education</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="country-card">
+                <h3>🇨🇭 Switzerland</h3>
+                <p>Global Hospitality Programs</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+<section class="services-section">
+
+```
+<div class="container">
+
+    <h2 class="section-title">
+        Our Services
+    </h2>
+
+    <div class="row">
+
+        <div class="col-md-3 mb-4">
+            <div class="service-card">
+                🎓
+                <h4>Study Abroad</h4>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="service-card">
+                ✈️
+                <h4>Student Visa</h4>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="service-card">
+                🌍
+                <h4>Tourist Visa</h4>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="service-card">
+                📋
+                <h4>Visiting Visa</h4>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+<section id="lead-form" class="lead-section">
+
+```
+<div class="container">
+
+    <div class="lead-card">
+
+        <h2>Get Free Expert Guidance</h2>
+
+        <p class="text-center text-muted mb-4">
+            Fill out the form and our counselors will contact you shortly.
+        </p>
+
+        <form method="POST">
+
+            {% csrf_token %}
+
+            <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" name="name" class="form-control custom-input" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Phone Number</label>
+                <input type="text" name="phone" class="form-control custom-input" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Interested Service</label>
+
+                <select name="service" class="form-select custom-input" required>
+                    <option value="">Select Service</option>
+                    <option value="Study Abroad">Study Abroad</option>
+                    <option value="Student Visa">Student Visa</option>
+                    <option value="Tourist Visa">Tourist Visa</option>
+                    <option value="Visiting Visa">Visiting Visa</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Message</label>
+                <textarea name="message" rows="4" class="form-control custom-input"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold w-100">
+                Request Free Counseling
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+{% endblock %}
+{% load static %}
+
+

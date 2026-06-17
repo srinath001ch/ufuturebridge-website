@@ -1,0 +1,325 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#071A3D;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    background:#071A3D !important;
+    padding:15px 40px;
+    border-bottom:1px solid rgba(212,175,55,.3);
+}
+
+.logo-img{
+    height:75px;
+}
+
+.logo-text{
+    color:#D4AF37;
+    font-size:38px;
+    font-weight:700;
+    margin-left:15px;
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+}
+
+.nav-link-custom{
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.nav-link-custom:hover{
+    color:#D4AF37;
+}
+
+.call-btn{
+    background:#D4AF37;
+    color:#071A3D;
+    padding:12px 25px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:700;
+    margin-left:25px;
+}
+
+.call-btn:hover{
+    background:#b8902d;
+    color:white;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero{
+    background:
+    linear-gradient(
+        rgba(7,26,61,.85),
+        rgba(7,26,61,.85)
+    ),
+    url("/static/images/hero-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+    color:white;
+}
+
+.hero-title{
+    font-size:65px;
+    font-weight:700;
+    color:#D4AF37;
+}
+
+.hero-tagline{
+    font-size:34px;
+    margin-top:20px;
+}
+
+.hero-subtitle{
+    font-size:20px;
+    margin-top:20px;
+    color:#f2f2f2;
+}
+
+/* ==========================
+   GOLD BUTTON
+========================== */
+
+.btn-gold{
+    background:#D4AF37;
+    color:#071A3D;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:700;
+    text-decoration:none;
+    display:inline-block;
+    margin-top:25px;
+}
+
+.btn-gold:hover{
+    background:#b8902d;
+    color:white;
+}
+
+/* ==========================
+   STATS
+========================== */
+
+.stats-section{
+    padding:80px 0;
+    background:#071A3D;
+}
+
+.stat-card{
+    background:#0B214A;
+    color:white;
+    text-align:center;
+    padding:30px;
+    border-radius:20px;
+    border:1px solid rgba(212,175,55,.3);
+}
+
+.stat-card h2{
+    color:#D4AF37;
+    font-size:42px;
+}
+
+/* ==========================
+   DESTINATIONS
+========================== */
+
+.destination-section{
+    background:#071A3D;
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    color:#D4AF37;
+    margin-bottom:50px;
+    font-size:40px;
+    font-weight:700;
+}
+
+.country-card{
+    background:#0B214A;
+    color:white;
+    text-align:center;
+    padding:35px;
+    border-radius:20px;
+    border:1px solid rgba(212,175,55,.3);
+    transition:0.3s;
+}
+
+.country-card:hover{
+    transform:translateY(-8px);
+    border-color:#D4AF37;
+}
+
+.country-card h3{
+    color:#D4AF37;
+}
+
+/* ==========================
+   SERVICES
+========================== */
+
+.services-section{
+    background:#071A3D;
+    padding:80px 0;
+}
+
+.service-card{
+    background:#0B214A;
+    color:white;
+    text-align:center;
+    padding:35px;
+    border-radius:20px;
+    border:1px solid rgba(212,175,55,.3);
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    border-color:#D4AF37;
+}
+
+.service-card h4{
+    margin-top:15px;
+    color:#D4AF37;
+}
+
+/* ==========================
+   LEAD FORM
+========================== */
+
+.lead-section{
+    background:#071A3D;
+    padding:80px 0;
+}
+
+.lead-card{
+    background:#0B214A;
+    color:white;
+    max-width:850px;
+    margin:auto;
+    padding:50px;
+    border-radius:25px;
+    border:2px solid #D4AF37;
+}
+
+.lead-card h2{
+    text-align:center;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.form-label{
+    color:white;
+    font-weight:600;
+}
+
+.custom-input{
+    background:#071A3D;
+    color:white;
+    border:1px solid #D4AF37;
+    border-radius:12px;
+    padding:14px;
+}
+
+.custom-input:focus{
+    background:#071A3D;
+    color:white;
+    border-color:#D4AF37;
+    box-shadow:0 0 10px rgba(212,175,55,.4);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+    background:#041126;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+    border-top:2px solid #D4AF37;
+}
+
+.footer h3{
+    color:#D4AF37;
+}
+
+/* ==========================
+   WHATSAPP BUTTON
+========================== */
+
+.whatsapp-btn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    z-index:999;
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .logo-text{
+        font-size:24px;
+    }
+
+    .hero-title{
+        font-size:40px;
+    }
+
+    .hero-tagline{
+        font-size:24px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+    }
+
+    .nav-link-custom{
+        margin-left:15px;
+    }
+}
